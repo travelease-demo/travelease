@@ -1,7 +1,10 @@
 bin/
 obj/
 publish/
-data/
+# Runtime data only (reports, keys). Do NOT ignore "data/" as a whole: on Windows git ignores case,
+# so it would also hide the Data/ source folder.
+data/keys/
+data/reports/
 .vs/
 .vscode/
 .idea/
