@@ -7,6 +7,8 @@
 
 # Runtime data generated when running locally
 data/
+# On Windows "data" and "Data" are the same folder, so local runs write keys into the Data/ source folder
+Data/keys/
 
 # IDE / OS files
 .vs/

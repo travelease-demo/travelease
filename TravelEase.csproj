@@ -27,8 +27,9 @@
   </ItemGroup>
 
   <PropertyGroup>
-    <!-- Docker learning material, docs, locally published output and runtime data are not part of the app. -->
-    <DefaultItemExcludes>$(DefaultItemExcludes);docker/**;docs/**;publish/**;data/**</DefaultItemExcludes>
+    <!-- Docker learning material, docs and locally published output are not part of the app.
+         Do NOT add "data/**" here: MSBuild globs are case-insensitive, so it would also drop the Data/ source folder. -->
+    <DefaultItemExcludes>$(DefaultItemExcludes);docker/**;docs/**;publish/**</DefaultItemExcludes>
   </PropertyGroup>
 
 </Project>
